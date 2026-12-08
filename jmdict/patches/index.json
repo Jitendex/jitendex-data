@@ -2574,5 +2574,13 @@
         "AuthorId": 1,
         "AuthorComment": "Add search-only tag to hiragana form (replacing patch #29).",
         "PreviousPatchId": null
+    },
+    "323": {
+        "SequenceId": 1416770,
+        "SequenceDate": "2026-12-03",
+        "CreatedAt": "2026-12-08T20:43:11.038994",
+        "AuthorId": 2,
+        "AuthorComment": "Rebasing patch #85 onto new sequence version from date 2026-12-03.",
+        "PreviousPatchId": null
     }
 }
