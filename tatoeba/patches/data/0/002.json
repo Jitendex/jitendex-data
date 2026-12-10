@@ -1,0 +1,14 @@
+{
+    "revision": [
+        {
+            "op": "test",
+            "path": "/Example/Segmentations/0/Tokens/7/SentenceForm",
+            "value": "奪われる"
+        },
+        {
+            "op": "replace",
+            "path": "/Example/Segmentations/0/Tokens/7/SentenceForm",
+            "value": "奪われた"
+        }
+    ]
+}
