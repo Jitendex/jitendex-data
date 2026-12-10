@@ -1,0 +1,44 @@
+{
+    "revision": [
+        {
+            "op": "test",
+            "path": "/Example/Segmentations/0/Tokens/2/Headword",
+            "value": "凝乎と"
+        },
+        {
+            "op": "replace",
+            "path": "/Example/Segmentations/0/Tokens/2/Headword",
+            "value": "じっと"
+        },
+        {
+            "op": "test",
+            "path": "/Example/Segmentations/0/Tokens/2/Reading",
+            "value": "じっと"
+        },
+        {
+            "op": "replace",
+            "path": "/Example/Segmentations/0/Tokens/2/Reading",
+            "value": null
+        },
+        {
+            "op": "test",
+            "path": "/Example/Segmentations/0/Tokens/2/EntryId",
+            "value": null
+        },
+        {
+            "op": "replace",
+            "path": "/Example/Segmentations/0/Tokens/2/EntryId",
+            "value": 1005870
+        },
+        {
+            "op": "test",
+            "path": "/Example/Segmentations/0/Tokens/2/SentenceForm",
+            "value": "じっと"
+        },
+        {
+            "op": "replace",
+            "path": "/Example/Segmentations/0/Tokens/2/SentenceForm",
+            "value": null
+        }
+    ]
+}
